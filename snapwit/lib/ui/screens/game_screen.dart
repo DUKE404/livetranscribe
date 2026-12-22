@@ -204,6 +204,11 @@ class _GameScreenState extends ConsumerState<GameScreen>
         round = null;
         phase = _Phase.intro;
       });
+      if (widget.pilot != null) {
+        _next = Timer(const Duration(milliseconds: 1500), () {
+          if (mounted && phase == _Phase.intro) _startPart();
+        });
+      }
     } else {
       _over();
     }

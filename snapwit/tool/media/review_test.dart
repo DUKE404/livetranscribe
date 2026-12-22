@@ -24,6 +24,7 @@ import 'sample.dart';
 
 const out = String.fromEnvironment('OUT', defaultValue: '/tmp/shots');
 const lang = String.fromEnvironment('LANG', defaultValue: 'en');
+const only = String.fromEnvironment('ONLY'); // comma-separated screen names
 const dpr = 2.0;
 
 void main() {
@@ -71,6 +72,7 @@ void main() {
     testWidgets('render ${dark ? 'dark' : 'light'}', (t) async {
       setScreen(t, const Size(412, 892), dpr: dpr);
       for (final e in screens.entries) {
+        if (only.isNotEmpty && !only.split(',').contains(e.key)) continue;
         final s = await makeServices(
           runs: e.key == 'welcome' ? [] : sampleRuns(),
           kv: {

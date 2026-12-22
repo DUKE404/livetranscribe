@@ -21,7 +21,7 @@ const kGameColors = [
   Color(0xFFFF6B3D), // orange
   Color(0xFF4F7BFF), // blue
   Color(0xFF14B88F), // green
-  Color(0xFFFFC533), // yellow
+  Color(0xFFEBA900), // yellow, dark enough to read on white
   Color(0xFFFF7FB8), // pink
   Color(0xFF8C5CE0), // violet
 ];

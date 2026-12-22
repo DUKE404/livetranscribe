@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'dart:async';
 
 import 'package:clock/clock.dart';
@@ -5,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:snapwit/app_state.dart';
+import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:snapwit/core/env.dart';
 import 'package:snapwit/data/progress.dart';
 import 'package:snapwit/data/store.dart';
@@ -277,13 +280,23 @@ void main() {
     });
   });
 
-  test('data survives a restart and an app update', () async {
-    final s = await makeServices(
-      runs: [r('reaction', 700, DateTime(2027))],
-      kv: {'settings': const Settings(sound: false, skin: Skin.rose).toJson()},
-    );
-    expect(Settings.fromJson(s.store.get<Map<String, Object?>>('settings', {})).skin, Skin.rose);
-    // Unknown and missing keys, as after an update or downgrade.
+  test('data survives a restart', () async {
+    sqfliteFfiInit();
+    final dir = Directory.systemTemp.createTempSync();
+    final file = '${dir.path}/snapwit.db';
+    var store = await Store.open(file, factory: databaseFactoryFfi);
+    await store.addRun(r('reaction', 700, DateTime(2027)));
+    await store.set('settings', const Settings(sound: false, skin: Skin.rose).toJson());
+    await store.close();
+
+    store = await Store.open(file, factory: databaseFactoryFfi);
+    expect(store.runs.single.score, 700);
+    expect(Settings.fromJson(store.get('settings', {})).skin, Skin.rose);
+    await store.close();
+    dir.deleteSync(recursive: true);
+  });
+
+  test('settings written by another app version are read safely', () {
     final odd = Settings.fromJson({'skin': 'gone', 'theme': 3, 'future': true});
     expect((odd.skin, odd.sound), (Skin.sun, true));
   });

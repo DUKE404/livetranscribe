@@ -464,9 +464,11 @@ class _RhythmState extends _RoundState<RhythmRound> {
         behavior: HitTestBehavior.opaque,
         onPointerDown: (_) => tap(),
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Expanded(
+            Flexible(
               child: Center(
+                heightFactor: 1,
                 child: AnimatedBuilder(
                   animation: pulse,
                   builder: (_, _) {
@@ -479,7 +481,7 @@ class _RhythmState extends _RoundState<RhythmRound> {
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
                             color: Color.lerp(sw.surface, c, ready ? .35 + .65 * v : v),
-                            border: Border.all(color: ready ? c : sw.raised, width: 6),
+                            border: Border.all(color: ready ? c : sw.line, width: 6),
                           ),
                           child: Icon(
                             ready ? Icons.touch_app_rounded : Icons.hearing_rounded,
@@ -493,6 +495,7 @@ class _RhythmState extends _RoundState<RhythmRound> {
                 ),
               ),
             ),
+            const SizedBox(height: 28),
             FittedBox(
               fit: BoxFit.scaleDown,
               child: Row(
@@ -508,7 +511,7 @@ class _RhythmState extends _RoundState<RhythmRound> {
                       height: 13,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        color: (ready ? i < taps.length : i <= beat) ? c : sw.raised,
+                        color: (ready ? i < taps.length : i <= beat) ? c : sw.line,
                       ),
                     ),
                 ],

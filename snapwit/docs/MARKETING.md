@@ -89,10 +89,10 @@ Każdy trwa 15–25 s: hak na górze od pierwszej klatki, gra od razu, prawdziwy
 | 09 | What Comes Next | What comes next? | Got all of them? Then the code is for you. | 15 |
 | 10 | What Comes Next | Easy, easy, easy, wait | Which one stopped you? | 16 |
 | 11 | Missing Number | School math, but the number is missing | No calculator. Go. | 14 |
-| 12 | Missing Number | Spot my mistake | One of these answers is wrong. Which? | 14 |
+| 12 | Missing Number | Spot my mistake | I got at least one wrong. Which? | 14 |
 | 13 | Two Scenes | One shape changed. Find it before me | Faster than me? Prove it with the code. | 16 |
 | 14 | Echo | Copy the order | Sound on. It helps. | 17 |
-| 15 | Echo | I lost it on the last step | Your turn to go further. | 17 |
+| 15 | Echo | I forgot the very first one | Your turn. It cannot go worse. | 17 |
 | 16 | Corner of the Eye | Stare at the cross. Don't look away | Did you catch the dot without moving your eyes? | 14 |
 | 17 | Corner of the Eye | Ignore the hollow ones | Your eyes will try to cheat. | 15 |
 | 18 | Lost in the Crowd | Keep track of these dots | Pick one. Follow it. Still sure? | 16 |

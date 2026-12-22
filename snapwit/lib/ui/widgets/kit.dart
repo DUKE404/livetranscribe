@@ -220,7 +220,7 @@ class SwPage extends StatelessWidget {
           Expanded(
             child: ListView(
               padding: const EdgeInsets.fromLTRB(Sw.page, 8, Sw.page, 28),
-              children: [for (final c in children) Narrow(c)],
+              children: [for (final c in children) Narrow(SizedBox(width: double.infinity, child: c))],
             ),
           ),
           if (footer != null)

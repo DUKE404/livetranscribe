@@ -276,9 +276,10 @@ class DiffRound {
     final n = math.min<int>(cols * rows, _lerpInt(level, 6, 17));
     final cells = r.sample(List.generate(cols * rows, (i) => i), n);
     PlacedGlyph place(int cell) => PlacedGlyph(
-      (cell % cols + .5 + r.between(-.12, .12)) / cols,
-      (cell ~/ cols + .5 + r.between(-.12, .12)) / rows,
-      r.between(.5, .62),
+      // 4% margin on every side, so nothing touches the panel's edge.
+      .04 + .92 * (cell % cols + .5 + r.between(-.1, .1)) / cols,
+      .04 + .92 * (cell ~/ cols + .5 + r.between(-.1, .1)) / rows,
+      r.between(.58, .7),
       GlyphSpec(r.pick(kDirectional), rot: r.below(8), color: r.below(kPaletteSize), filled: r.chance(.7)),
     );
     final left = cells.map(place).toList();
