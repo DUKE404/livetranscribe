@@ -1,5 +1,5 @@
 [
- {"id":"01-snap-wait","game":"reaction","hook":"Don't tap too early","caption":"My thumb betrayed me on round 4. What's your time?","seed":101,"think":150,"accuracy":1,"seconds":13},
+ {"id":"01-snap-wait","game":"reaction","hook":"Don't tap too early","caption":"Wait for the snap. What's your time?","seed":101,"think":150,"accuracy":1,"seconds":13},
  {"id":"02-snap-early","game":"reaction","hook":"Watch me ruin a perfect run","caption":"Patience is a skill, apparently.","seed":118,"think":150,"accuracy":0.65,"seconds":14},
  {"id":"03-afterglow","game":"visualMemory","hook":"Look for one second. Now tap them all","caption":"Pause on the last board. Did you get every tile?","seed":203,"think":900,"accuracy":1,"seconds":15},
  {"id":"04-afterglow-fail","game":"visualMemory","hook":"I was so sure about that tile","caption":"Which one did I get wrong?","seed":211,"think":800,"accuracy":0.6,"seconds":15},
@@ -26,7 +26,7 @@
  {"id":"25-opposite-brain","game":"reverse","hook":"My hands stopped listening","caption":"Try this after a coffee and before one.","seed":1322,"think":520,"accuracy":0.8,"seconds":12},
  {"id":"26-blind-walk","game":"spatial","hook":"Follow the arrows in your head","caption":"Where did you end up?","seed":1405,"think":1300,"accuracy":1,"seconds":16},
  {"id":"27-beat","game":"rhythm","hook":"Sound on. Now keep the beat","caption":"Tap along on your screen. Honestly now.","seed":1502,"think":300,"accuracy":1,"seconds":15},
- {"id":"28-impossible","kind":"impossible","hook":"One mistake and it's over","caption":"How far would you get?","seed":1603,"think":900,"accuracy":0.93,"seconds":20},
- {"id":"29-impossible-long","kind":"impossible","hook":"A new game every single round","caption":"Everything changes except the rule: no mistakes.","seed":1619,"think":750,"accuracy":0.95,"seconds":22},
+ {"id":"28-impossible","kind":"impossible","hook":"One mistake and it's over","caption":"How far would you get?","seed":1603,"think":900,"accuracy":0.8,"seconds":32},
+ {"id":"29-impossible-long","kind":"impossible","hook":"A new game every single round","caption":"Everything changes except the rule: no mistakes.","seed":1619,"think":750,"accuracy":0.82,"seconds":32},
  {"id":"30-mix","kind":"mix","hook":"Three games, one minute","caption":"Send the code to someone who thinks they are fast.","seed":1702,"think":650,"accuracy":0.9,"seconds":20}
 ]

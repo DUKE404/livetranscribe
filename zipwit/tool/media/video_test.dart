@@ -137,6 +137,9 @@ void main() {
       while (done == null && frame < (v['seconds'] as int) * _fps) {
         await shoot();
       }
+      if (v['kind'] == 'impossible') {
+        expect(done, isNotNull, reason: 'the losing round must be on camera: change seed or accuracy');
+      }
       // Play the rest off camera, so the score on the end card is the real one
       // and the code replays exactly these rounds.
       fx.on = false;

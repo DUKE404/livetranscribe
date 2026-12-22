@@ -78,7 +78,7 @@ Każdy trwa 15–25 s: hak na górze od pierwszej klatki, gra od razu, prawdziwy
 <!-- shorts -->
 | # | Gra | Hak na ekranie | Opis pod filmem | Gra (s) |
 |---|---|---|---|---:|
-| 01 | Snap | Don't tap too early | My thumb betrayed me on round 4. What's your time? | 13 |
+| 01 | Snap | Don't tap too early | Wait for the snap. What's your time? | 13 |
 | 02 | Snap | Watch me ruin a perfect run | Patience is a skill, apparently. | 14 |
 | 03 | Afterglow | Look for one second. Now tap them all | Pause on the last board. Did you get every tile? | 15 |
 | 04 | Afterglow | I was so sure about that tile | Which one did I get wrong? | 15 |
@@ -105,8 +105,8 @@ Każdy trwa 15–25 s: hak na górze od pierwszej klatki, gra od razu, prawdziwy
 | 25 | Opposite Day | My hands stopped listening | Try this after a coffee and before one. | 12 |
 | 26 | Blind Walk | Follow the arrows in your head | Where did you end up? | 16 |
 | 27 | Keep the Beat | Sound on. Now keep the beat | Tap along on your screen. Honestly now. | 15 |
-| 28 | Impossible | One mistake and it's over | How far would you get? | 20 |
-| 29 | Impossible | A new game every single round | Everything changes except the rule: no mistakes. | 22 |
+| 28 | Impossible | One mistake and it's over | How far would you get? | 32 |
+| 29 | Impossible | A new game every single round | Everything changes except the rule: no mistakes. | 32 |
 | 30 | 60-second mix | Three games, one minute | Send the code to someone who thinks they are fast. | 20 |
 <!-- /shorts -->
 
