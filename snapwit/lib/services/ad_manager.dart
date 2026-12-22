@@ -22,6 +22,10 @@ class AdManager extends ChangeNotifier {
 
   bool _started = false;
   bool privacyOptionsRequired = false;
+
+  /// True once Google's consent service has said that a choice was made or
+  /// that none is needed here. Stays false while that is unknown (offline).
+  bool consentResolved = false;
   InterstitialAd? _interstitial;
   RewardedAd? _rewarded;
   DateTime? _interstitialAt, _rewardedAt;
@@ -75,6 +79,8 @@ class AdManager extends ChangeNotifier {
       privacyOptionsRequired =
           await ConsentInformation.instance.getPrivacyOptionsRequirementStatus() ==
           PrivacyOptionsRequirementStatus.required;
+      final status = await ConsentInformation.instance.getConsentStatus();
+      consentResolved = status == ConsentStatus.obtained || status == ConsentStatus.notRequired;
       notifyListeners();
     } catch (_) {}
   }

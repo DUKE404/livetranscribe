@@ -25,7 +25,7 @@ Future<void> loadFonts() async {
   }
 }
 
-Future<Services> makeServices({List<Run> runs = const [], Map<String, Object?> kv = const {}}) async {
+Future<Services> makeServices({List<Run> runs = const [], Map<String, Object?> kv = const {}, Fx? fx}) async {
   sqfliteFfiInit();
   final store = await Store.open(inMemoryDatabasePath, factory: databaseFactoryFfiNoIsolate);
   for (final e in kv.entries) {
@@ -36,7 +36,7 @@ Future<Services> makeServices({List<Run> runs = const [], Map<String, Object?> k
   }
   return Services(
     store: store,
-    fx: Fx(sound: false, haptics: false),
+    fx: fx ?? Fx(sound: false, haptics: false),
     telemetry: Telemetry(),
     params: const RemoteParams(),
   );

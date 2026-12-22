@@ -106,6 +106,20 @@ class _ResultScreenState extends ConsumerState<ResultScreen> with SingleTickerPr
     final progress = ref.watch(progressProvider);
     final next = progress.suggest(not: p.single);
 
+    final weak = again && s.score < (s.impossible ? 3 : 300);
+    Widget share(Tone t) => SwButton(
+      codeFor(s) == null || t == Tone.quiet ? l.share : l.challengeFriend,
+      tone: t,
+      icon: Icons.ios_share_rounded,
+      onTap: () => push<void>(context, ShareScreen(s)),
+    );
+    Widget retry(Tone t) => SwButton(
+      l.again,
+      tone: t,
+      icon: needAd ? Icons.smart_display_outlined : Icons.replay_rounded,
+      onTap: _again,
+    );
+
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (did, _) => did ? null : unawaited(_leave(null)),
@@ -183,9 +197,10 @@ class _ResultScreenState extends ConsumerState<ResultScreen> with SingleTickerPr
                               )
                             else
                               Text(
-                                s.impossible
-                                    ? l.bestIs(s.previousBest)
-                                    : '${l.remark(s.score)} ${l.bestIs(s.previousBest)}',
+                                [
+                                  if (!s.impossible) l.remark(s.score),
+                                  if (s.previousBest > 0) l.bestIs(s.previousBest),
+                                ].join(' '),
                                 textAlign: TextAlign.center,
                                 style: Type.body.copyWith(color: sw.muted),
                               ),
@@ -256,26 +271,15 @@ class _ResultScreenState extends ConsumerState<ResultScreen> with SingleTickerPr
                 child: Narrow(
                   Column(
                     children: [
+                      // Nobody wants to show off a bad run: offer another go first.
                       SizedBox(
                         width: double.infinity,
-                        child: SwButton(
-                          codeFor(s) == null ? l.share : l.challengeFriend,
-                          icon: Icons.ios_share_rounded,
-                          onTap: () => push<void>(context, ShareScreen(s)),
-                        ),
+                        child: weak ? retry(Tone.primary) : share(Tone.primary),
                       ),
                       const SizedBox(height: 10),
                       Row(
                         children: [
-                          if (again)
-                            Expanded(
-                              child: SwButton(
-                                l.again,
-                                tone: Tone.quiet,
-                                icon: needAd ? Icons.smart_display_outlined : Icons.replay_rounded,
-                                onTap: _again,
-                              ),
-                            ),
+                          if (again) Expanded(child: weak ? share(Tone.quiet) : retry(Tone.quiet)),
                           if (again) const SizedBox(width: 10),
                           Expanded(
                             child: s.impossible || p.mode == Mode.custom

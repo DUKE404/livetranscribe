@@ -82,7 +82,7 @@ class Sw extends ThemeExtension<Sw> {
           bg: const Color(0xFFEDF0F6),
           surface: const Color(0xFFFFFFFF),
           raised: const Color(0xFFDFE5F0),
-          cell: const Color(0xFFFFFFFF),
+          cell: const Color(0xFFCFD8E9),
           line: const Color(0xFFCCD4E3),
           ink: const Color(0xFF131A2A),
           muted: const Color(0xFF55607A),

@@ -83,15 +83,16 @@ class Services {
   Future<void> applyAnalytics(Settings s) async {
     final tcf = await Native.tcfPurposes();
     await telemetry.setAllowed(
-      analyticsAllowed(s.analytics, tcf),
+      analyticsAllowed(s.analytics, tcf, resolved: ads.consentResolved),
       adStorage: tcf == null || tcf.startsWith('1'),
     );
   }
 
   /// Where the TCF form applies ([tcf] is not null), analytics needs purpose 1
-  /// (storage) and purpose 8 (measurement); elsewhere the switch decides.
-  static bool analyticsAllowed(bool enabled, String? tcf) {
-    if (!enabled) return false;
+  /// (storage) and purpose 8 (measurement); elsewhere the switch decides. Until
+  /// it is known which case this is ([resolved]), nothing is collected.
+  static bool analyticsAllowed(bool enabled, String? tcf, {required bool resolved}) {
+    if (!enabled || !resolved) return false;
     if (tcf == null) return true;
     return tcf.length >= 8 && tcf[0] == '1' && tcf[7] == '1';
   }

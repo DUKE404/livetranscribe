@@ -14,7 +14,6 @@ class RemoteParams {
     'reward_premium_minutes': 60,
     'impossible_free_attempts': 3,
     'review_prompt_min_games': 12,
-    'min_supported_build': 0,
   };
 
   bool flag(String k) => (_v[k] ?? defaults[k])! as bool;

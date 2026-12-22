@@ -1,0 +1,40 @@
+default_platform(:android)
+
+AAB = "../build/app/outputs/bundle/prodRelease/app-prod-release.aab"
+
+# Every lane refuses to run on an incomplete build or listing, and none of
+# them can publish to everyone without the word "publish" typed out.
+platform :android do
+  desc "Build the signed bundle. Fails when a production value is missing."
+  lane :bundle do
+    sh("bash ../tool/release.sh")
+  end
+
+  desc "Upload to internal testing (available in minutes, up to 100 testers)"
+  lane :internal do
+    bundle
+    upload_to_play_store(track: "internal", aab: AAB, skip_upload_metadata: true,
+      skip_upload_images: true, skip_upload_screenshots: true)
+  end
+
+  desc "Move the internal build to closed testing (12 testers for 14 days)"
+  lane :closed do
+    upload_to_play_store(track: "internal", track_promote_to: "alpha", skip_upload_aab: true,
+      skip_upload_metadata: true, skip_upload_images: true, skip_upload_screenshots: true)
+  end
+
+  desc "Upload store texts, graphics and screenshots, without a build"
+  lane :listing do
+    sh("python3 ../tool/check_store.py")
+    upload_to_play_store(track: "internal", skip_upload_apk: true, skip_upload_aab: true,
+      skip_upload_changelogs: true)
+  end
+
+  desc "Release to everyone: fastlane production confirm:publish [rollout:0.2]"
+  lane :production do |options|
+    UI.user_error!("Public release needs confirm:publish") unless options[:confirm] == "publish"
+    upload_to_play_store(track: "alpha", track_promote_to: "production",
+      rollout: (options[:rollout] || "0.2").to_s, skip_upload_aab: true, skip_upload_metadata: true,
+      skip_upload_images: true, skip_upload_screenshots: true)
+  end
+end

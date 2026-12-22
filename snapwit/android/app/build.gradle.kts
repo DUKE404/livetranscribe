@@ -76,6 +76,7 @@ android {
 
     buildTypes {
         release {
+            proguardFiles("proguard-rules.pro")
             // Debug-signed builds install for testing but Google Play rejects them.
             signingConfig = signingConfigs.findByName("upload") ?: signingConfigs.getByName("debug")
         }

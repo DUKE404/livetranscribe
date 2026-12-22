@@ -227,12 +227,14 @@ void main() {
       expect((s.adFree, s.premium), (true, false));
     });
     test('analytics needs TCF purposes 1 and 8 where the form applies', () {
-      expect(Services.analyticsAllowed(true, null), isTrue);
-      expect(Services.analyticsAllowed(false, null), isFalse);
-      expect(Services.analyticsAllowed(true, ''), isFalse);
-      expect(Services.analyticsAllowed(true, '10000001'), isTrue);
-      expect(Services.analyticsAllowed(true, '10000000'), isFalse);
-      expect(Services.analyticsAllowed(true, '01111111'), isFalse);
+      expect(Services.analyticsAllowed(true, null, resolved: true), isTrue);
+      expect(Services.analyticsAllowed(false, null, resolved: true), isFalse);
+      expect(Services.analyticsAllowed(true, '', resolved: true), isFalse);
+      expect(Services.analyticsAllowed(true, '10000001', resolved: true), isTrue);
+      expect(Services.analyticsAllowed(true, '10000000', resolved: true), isFalse);
+      expect(Services.analyticsAllowed(true, '01111111', resolved: true), isFalse);
+      // Offline on first launch: we do not know yet, so nothing is sent.
+      expect(Services.analyticsAllowed(true, null, resolved: false), isFalse);
     });
   });
 

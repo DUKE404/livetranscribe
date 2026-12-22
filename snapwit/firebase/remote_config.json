@@ -1,0 +1,13 @@
+{
+  "parameters": {
+    "ads_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN", "description": "Emergency switch for all ads"},
+    "banner_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
+    "interstitial_enabled": {"defaultValue": {"value": "true"}, "valueType": "BOOLEAN"},
+    "interstitial_min_games": {"defaultValue": {"value": "4"}, "valueType": "NUMBER", "description": "Finished games between full-screen ads (app clamps to 2-50)"},
+    "interstitial_min_seconds": {"defaultValue": {"value": "180"}, "valueType": "NUMBER", "description": "Seconds between full-screen ads (app clamps to 60-3600)"},
+    "interstitial_first_session": {"defaultValue": {"value": "false"}, "valueType": "BOOLEAN"},
+    "reward_premium_minutes": {"defaultValue": {"value": "60"}, "valueType": "NUMBER"},
+    "impossible_free_attempts": {"defaultValue": {"value": "3"}, "valueType": "NUMBER"},
+    "review_prompt_min_games": {"defaultValue": {"value": "12"}, "valueType": "NUMBER"}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Create as one-time products in Play Console > Monetize > One-time products, non-consumable. Prices are a starting hypothesis in USD; let Google convert them, then round per country.",
+  "products": [
+    {"id": "premium_lifetime", "price_usd": 4.99, "listings": {
+      "en-US": ["Premium forever", "No ads, unlimited Impossible, custom mixes, all colors and full statistics. One payment."],
+      "de-DE": ["Premium für immer", "Keine Werbung, Unmöglich ohne Limit, eigene Mixe, alle Farben, volle Statistik. Einmal zahlen."],
+      "es-ES": ["Premium para siempre", "Sin anuncios, Imposible sin límite, mezclas, colores y estadísticas. Un solo pago."],
+      "fr-FR": ["Premium à vie", "Sans pub, Impossible illimité, mix, couleurs et statistiques complètes. Un seul paiement."],
+      "it-IT": ["Premium per sempre", "Niente pubblicità, Impossibile senza limiti, mix, colori e statistiche. Un solo pagamento."],
+      "pl-PL": ["Premium na zawsze", "Bez reklam, Niemożliwy bez limitu, własne miksy, kolory i pełne statystyki. Jedna płatność."],
+      "pt-BR": ["Premium para sempre", "Sem anúncios, Impossível sem limite, misturas, cores e estatísticas. Um só pagamento."]}},
+    {"id": "remove_ads", "price_usd": 2.99, "listings": {
+      "en-US": ["Remove ads", "No banners and no ads between games. Optional reward ads stay available. One payment."],
+      "de-DE": ["Werbung entfernen", "Keine Banner und keine Werbung zwischen Spielen. Freiwillige Bonus-Werbung bleibt. Einmal zahlen."],
+      "es-ES": ["Quitar anuncios", "Sin banners ni anuncios entre partidas. Los anuncios con premio siguen siendo opcionales."],
+      "fr-FR": ["Supprimer les pubs", "Ni bannière ni pub entre les parties. Les pubs avec récompense restent facultatives."],
+      "it-IT": ["Rimuovi pubblicità", "Niente banner né annunci tra le partite. Gli annunci con premio restano facoltativi."],
+      "pl-PL": ["Usuń reklamy", "Bez banerów i reklam między grami. Dobrowolne reklamy z nagrodą zostają. Jedna płatność."],
+      "pt-BR": ["Remover anúncios", "Sem banners nem anúncios entre partidas. Os anúncios com prêmio continuam opcionais."]}}
+  ]
+}
