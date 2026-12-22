@@ -1,0 +1,61 @@
+<!-- title: Zipwit: 15 quick brain games -->
+<!-- description: Fifteen original brain games in rounds of about half a minute. Send a friend the exact same rounds with an 8-letter code. No account, works offline. -->
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1>How fast are you?</h1>
+      <p>Tap the moment the two halves snap together. That is one of fifteen games in Zipwit. Try it right here.</p>
+      {{cta}}
+    </div>
+    <button class="arena" id="arena" aria-describedby="msg">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><path class="top" d="M52 92a48 48 0 0 1 96 0z"/><path class="bot" d="M52 94a48 48 0 0 0 96 0z"/></svg>
+      <output id="msg">Tap to start</output>
+    </button>
+  </section>
+</div>
+{{shots}}
+<div class="wrap">
+  <section class="block">
+    <h2>Five skills, three games each</h2>
+    <ul class="games">{{games}}</ul>
+  </section>
+  <section class="block">
+    <h2>Ways to play</h2>
+    <div class="modes">
+      <div><h3>Daily Challenge</h3><p class="muted">Three games, the same for everyone in the world, new every day.</p></div>
+      <div><h3>Challenge a friend</h3><p class="muted">Play, then send the code. Your friend gets exactly the same rounds on their own phone.</p></div>
+      <div><h3>Impossible</h3><p class="muted">A new game every round and it speeds up. One mistake ends the run.</p></div>
+      <div><h3>1 vs 1</h3><p class="muted">Put one phone between two people. First correct answer takes the point.</p></div>
+    </div>
+  </section>
+  <section class="fair">
+    <h2>What it costs</h2>
+    <p>All fifteen games are free, with ads between some games. There is never an ad in the middle of a game and never a full-screen ad in your first session. Premium is a single payment that removes ads for good. There is no subscription.</p>
+    <p>Zipwit is a game. Scores are not an IQ test, a medical assessment or a diagnosis.</p>
+  </section>
+</div>
+<script>
+(() => {
+  const a = document.getElementById('arena'), m = document.getElementById('msg');
+  let state = 'idle', t0 = 0, timer = 0, best = Infinity;
+  const say = (big, small) => { m.innerHTML = ''; if (big) { const b = document.createElement('b'); b.textContent = big; m.append(b); } m.append(small); };
+  a.addEventListener('pointerdown', e => { e.preventDefault(); a.focus({preventScroll: true}); hit(); });
+  a.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); hit(); } });
+  function hit() {
+    if (state === 'idle') {
+      state = 'wait'; a.className = 'arena wait'; say('', 'Wait for the snap…');
+      timer = setTimeout(() => {
+        a.className = 'arena go'; say('', '');
+        requestAnimationFrame(() => { state = 'go'; t0 = performance.now(); });
+      }, 1300 + Math.random() * 2600);
+    } else if (state === 'wait') {
+      clearTimeout(timer); state = 'idle'; a.className = 'arena'; say('Too early', 'Tap to try again');
+    } else {
+      const ms = Math.round(performance.now() - t0), first = best === Infinity;
+      state = 'idle';
+      say(ms + ' ms', first ? 'Can you do better? Tap to go again' : ms < best ? 'Your best so far. Tap to go again' : 'Your best is ' + best + ' ms. Tap to go again');
+      best = Math.min(best, ms);
+    }
+  }
+})();
+</script>

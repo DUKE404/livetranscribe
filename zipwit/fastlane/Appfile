@@ -1,0 +1,3 @@
+package_name("app.zipwit.game")
+# Service account key from Play Console. Never commit it.
+json_key_file(ENV["PLAY_JSON_KEY"]) if ENV["PLAY_JSON_KEY"]
