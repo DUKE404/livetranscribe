@@ -1,6 +1,6 @@
 default_platform(:android)
 
-AAB = "../build/app/outputs/bundle/prodRelease/app-prod-release.aab"
+AAB = File.expand_path("../build/app/outputs/bundle/prodRelease/app-prod-release.aab", __dir__)
 
 # Every lane refuses to run on an incomplete build or listing, and none of
 # them can publish to everyone without the word "publish" typed out.
@@ -10,10 +10,10 @@ platform :android do
     sh("bash ../tool/release.sh")
   end
 
-  desc "Upload to internal testing (available in minutes, up to 100 testers)"
-  lane :internal do
+  desc "Upload to internal testing. Until Google has approved the app once: status:draft"
+  lane :internal do |options|
     bundle
-    upload_to_play_store(track: "internal", aab: AAB, skip_upload_metadata: true,
+    upload_to_play_store(track: "internal", aab: AAB, release_status: options[:status] || "completed", skip_upload_metadata: true,
       skip_upload_images: true, skip_upload_screenshots: true)
   end
 
@@ -30,11 +30,11 @@ platform :android do
       skip_upload_changelogs: true)
   end
 
-  desc "Release to everyone: fastlane production confirm:publish [rollout:0.2]"
+  desc "Release to everyone: fastlane production confirm:publish [rollout:0.2]. A first release cannot be staged."
   lane :production do |options|
     UI.user_error!("Public release needs confirm:publish") unless options[:confirm] == "publish"
     upload_to_play_store(track: "alpha", track_promote_to: "production",
-      rollout: (options[:rollout] || "0.2").to_s, skip_upload_aab: true, skip_upload_metadata: true,
+      rollout: options[:rollout]&.to_s, skip_upload_aab: true, skip_upload_metadata: true,
       skip_upload_images: true, skip_upload_screenshots: true)
   end
 end

@@ -48,3 +48,6 @@ app.*.map.json
 .widget_preview/
 /site/dist/
 /marketing/out/
+
+/fastlane/report.xml
+/fastlane/README.md

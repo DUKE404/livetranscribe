@@ -55,10 +55,10 @@ Google sprawdza `app-ads.txt` na domenie podanej w karcie sklepu. Własna domena
 
 ```
 tool/release.sh                                   # podpisany .aab i .apk
-bundle exec fastlane internal                     # test wewnętrzny
+bundle exec fastlane internal status:draft        # test wewnętrzny; po pierwszym zatwierdzeniu aplikacji bez status:draft
 bundle exec fastlane listing                      # teksty i grafiki w 7 językach
 bundle exec fastlane closed                       # test zamknięty
-bundle exec fastlane production confirm:publish   # publicznie, start dla 20%
+bundle exec fastlane production confirm:publish   # publicznie; przy aktualizacjach można dodać rollout:0.2
 ```
 
 Pierwszy plik `.aab` Google każe wysłać ręcznie w Play Console. Potem działa Fastlane: `export PLAY_JSON_KEY=/ścieżka/klucz.json` (konto usługi z rolą „Release manager”).
