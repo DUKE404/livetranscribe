@@ -8,6 +8,9 @@ on:
       - 'web/**'
       - 'render.yaml'
       - '**.md'
+      # Osobny projekt z własnym workflow
+      - 'snapwit/**'
+      - '.github/workflows/snapwit.yml'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,355 @@
+{
+ "@@locale": "en",
+ "about": "About",
+ "accentColor": "Accent color",
+ "accuracy": "{n}% correct",
+ "@accuracy": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "achievements": "Achievements",
+ "activity": "Activity",
+ "adChoices": "Ad privacy choices",
+ "adUnavailable": "No ad is available right now. Try again in a moment.",
+ "advancedStats": "See score trends, averages and answer times for every game with Premium.",
+ "advertisement": "Advertisement",
+ "again": "Again",
+ "allGames": "All games",
+ "analytics": "Share usage statistics",
+ "analyticsSub": "Helps us fix crashes and balance the games",
+ "appearance": "Appearance",
+ "attemptsLeft": "Free attempts today: {n}",
+ "@attemptsLeft": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "average": "Average",
+ "avgMs": "{n} ms average",
+ "@avgMs": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "badCode": "This code does not work. Check the letters, and make sure both of you have the latest version.",
+ "best": "Best",
+ "bestIs": "Your best is {n}.",
+ "@bestIs": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "bonusDaily": "Bonus challenge",
+ "bonusReady": "Three more games for today",
+ "brainScore": "Brain Score",
+ "brainScoreNote": "The average of your five skills, based on your best recent games. It measures your form in Snapwit and nothing else.",
+ "buyCancelled": "Purchase cancelled. You were not charged.",
+ "buyFailed": "The purchase did not go through. Try again, or check your payment method in Google Play.",
+ "buyPending": "Payment is pending. It unlocks once Google Play confirms it.",
+ "buyThanks": "Thank you! Your purchase is active.",
+ "calm": "Less motion",
+ "calmSub": "Turns off decorative animations",
+ "canYouBeatMe": "Can you beat me?",
+ "cannotOpen": "Could not open the page. Check your connection.",
+ "challengeFriend": "Challenge a friend",
+ "challengeHow": "You both play exactly the same rounds, on your own phones, whenever you like. The higher score wins.",
+ "challengeSub": "Same rounds, two phones, one code",
+ "close": "Close",
+ "code": "Code",
+ "colorSymbols": "Symbols on colors",
+ "colorSymbolsSub": "Play without relying on color vision",
+ "copied": "Code copied",
+ "copyCode": "Copy code",
+ "customMix": "Custom mix",
+ "customMixHow": "Pick at least two games, or take on all fifteen in one go.",
+ "customMixSub": "Your own set of games",
+ "dailyChallenge": "Daily Challenge",
+ "disclaimer": "Snapwit is a game. Scores are not an IQ test, a medical assessment or a diagnosis.",
+ "draw": "A perfect tie!",
+ "duelHow": "Put the phone between you. You both see the same round; the first correct answer takes the point. A wrong answer locks you out until the next round.",
+ "duelLose": "So close",
+ "duelRule": "First to {n} points",
+ "@duelRule": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "duelSub": "Two players, one phone",
+ "duelWin": "You win!",
+ "firstResult": "First result: now beat it",
+ "go": "Go",
+ "haptics": "Vibration",
+ "haveCode": "Got a code?",
+ "history": "History",
+ "historyLimit": "Showing the last {n} days. Premium keeps everything.",
+ "@historyLimit": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "home": "Home",
+ "impossibleHow": "A new game every round, and it gets harder fast. How far can you go?",
+ "impossibleSub": "One mistake and it is over",
+ "inARow": "in a row",
+ "language": "Language",
+ "licenses": "Open-source licenses",
+ "marathon": "All 15 games",
+ "modeDuel": "1 vs 1",
+ "modeImpossible": "Impossible",
+ "modeMix": "60-second mix",
+ "modes": "Modes",
+ "newBest": "New best, up by {n}",
+ "@newBest": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "newChallenge": "Start a new one",
+ "newChallengeHow": "Play first, then send your score with the code.",
+ "newLabel": "New",
+ "nextGame": "Next game",
+ "nextIn": "Next one in {s}",
+ "@nextIn": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "nothingToRestore": "No purchases found on this Google account.",
+ "oneMistake": "One mistake ends the run",
+ "oneTime": "One payment. No subscription.",
+ "passUntil": "Premium is active until {s}",
+ "@passUntil": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "pause": "Pause",
+ "paused": "Paused",
+ "pausedHint": "The round you left counts as a miss. The next one starts fresh.",
+ "perkColors": "Every accent color",
+ "perkHistory": "Full history of every game",
+ "perkModes": "Unlimited Impossible, custom mixes and the 15-game marathon",
+ "perkNoAds": "No ads",
+ "perkStats": "Trends, averages and answer times for every game",
+ "play": "Play",
+ "playAndSend": "Play and send",
+ "playing": "Playing",
+ "premium": "Premium",
+ "premiumActive": "Premium is yours",
+ "premiumForever": "Premium forever",
+ "premiumSub": "No ads, more modes, deeper stats",
+ "premiumTitle": "Pay once, keep it",
+ "privacy": "Privacy",
+ "privacyPolicy": "Privacy policy",
+ "progressTitle": "Progress",
+ "quickPlay": "Quick play",
+ "quit": "Quit",
+ "rematch": "Rematch",
+ "removeAds": "Just remove ads",
+ "restore": "Restore purchases",
+ "restored": "Purchases restored",
+ "resume": "Continue",
+ "rounds": "Rounds: {n}",
+ "@rounds": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "score": "Score",
+ "seconds": "{n} seconds",
+ "@seconds": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "settings": "Settings",
+ "share": "Share",
+ "shareFailed": "Sharing did not work. Try again.",
+ "shareHint": "Your friend gets exactly the same rounds with this code.",
+ "shareImpossible": "I survived {n} rounds of Impossible in Snapwit. Can you beat me?",
+ "@shareImpossible": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "shareText": "I scored {n}/1000 in {s}. Can you beat me?",
+ "@shareText": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "sound": "Sound",
+ "start": "Start",
+ "stats": "Stats",
+ "statsEmpty": "Nothing here yet. Play a game and it shows up.",
+ "storeOffline": "Google Play is not reachable right now. Everything else works offline.",
+ "streakDays": "Day streak: {n}",
+ "@streakDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "support": "Help and contact",
+ "terms": "Terms of use",
+ "themeDark": "Dark",
+ "themeLight": "Light",
+ "themeSystem": "System",
+ "time": "Answer time",
+ "toBeat": "To beat: {n}",
+ "@toBeat": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "training": "Training",
+ "trainingSub": "Pick a skill. The difficulty follows how well you play.",
+ "tryPremium": "Try Premium for {n} min",
+ "@tryPremium": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "unlockColor": "Unlock this color",
+ "unlockColorBody": "Watch one ad to keep this color, or get all of them with Premium.",
+ "unlocked": "Achievement unlocked",
+ "watchAd": "Watch ad",
+ "watchAdToPlay": "Watch an ad for one more attempt",
+ "watchAdToUnlock": "Watch an ad to unlock",
+ "welcomeTitle": "How fast are you?",
+ "youLost": "{n} still stands",
+ "@youLost": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "youWon": "You beat {n}!",
+ "@youWon": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "rTop": "Outstanding.",
+ "rGreat": "Sharp round.",
+ "rGood": "Solid.",
+ "rOk": "Warming up.",
+ "rLow": "Tough one. Go again.",
+ "sSpeed": "Speed",
+ "sMemory": "Memory",
+ "sFocus": "Focus",
+ "sLogic": "Logic",
+ "sPrecision": "Precision",
+ "gReaction": "Snap",
+ "gVisualMemory": "Afterglow",
+ "gNumberMemory": "Digit Vault",
+ "gColorConfusion": "Ring or Core",
+ "gPattern": "What Comes Next",
+ "gFastMath": "Missing Number",
+ "gFindDiff": "Two Scenes",
+ "gSequence": "Echo",
+ "gPeripheral": "Corner of the Eye",
+ "gTracking": "Lost in the Crowd",
+ "gOddOneOut": "The Odd One",
+ "gPrecisionTap": "Dead Center",
+ "gReverse": "Opposite Day",
+ "gSpatial": "Blind Walk",
+ "gRhythm": "Keep the Beat",
+ "hReaction": "Tap the moment the halves snap together. Not before.",
+ "hVisualMemory": "Remember the lit tiles, then tap them.",
+ "hNumberMemory": "Remember the number, then type it.",
+ "hColorConfusion": "See where the pin points, then tap that color.",
+ "hPattern": "Work out the rule and pick what comes next.",
+ "hFastMath": "Tap the number that completes the sum.",
+ "hFindDiff": "One shape has changed. Tap it in either scene.",
+ "hSequence": "Watch the pads light up, then repeat the order.",
+ "hPeripheral": "Keep your eyes on the cross. Tap where the solid dot flashed.",
+ "hTracking": "Follow the marked dots as they move, then tap them.",
+ "hOddOneOut": "One shape is different. Find it.",
+ "hPrecisionTap": "Tap when the shrinking ring meets the target.",
+ "hReverse": "Solid arrow: swipe its way. Hollow arrow: swipe the opposite way.",
+ "hSpatial": "Follow the arrows in your head from the dot. Tap where you end up.",
+ "hRhythm": "Listen to the beat, then keep it going by tapping.",
+ "aFirstGame": "Finish your first game",
+ "aAllGames": "Play all 15 games",
+ "aScore": "Score {n} in any game",
+ "@aScore": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "aStreak": "Play {n} days in a row",
+ "@aStreak": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "aGames": "Finish {n} games",
+ "@aGames": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "aBrain": "Reach a Brain Score of {n}",
+ "@aBrain": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "aImpossible": "Survive {n} rounds of Impossible",
+ "@aImpossible": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "aDuel": "Play a 1 vs 1 match",
+ "aChallenge": "Play a friend’s challenge"
+}

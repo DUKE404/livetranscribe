@@ -1,0 +1,189 @@
+key	en	de	es	fr	it	pl	pt
+about	About	Über	Acerca de	À propos	Informazioni	O aplikacji	Sobre
+accentColor	Accent color	Akzentfarbe	Color de acento	Couleur d’accent	Colore principale	Kolor przewodni	Cor de destaque
+accuracy	{n}% correct	{n} % richtig	{n} % de aciertos	{n} % de réussite	{n}% corrette	{n}% trafnych	{n}% de acertos
+achievements	Achievements	Erfolge	Logros	Succès	Obiettivi	Osiągnięcia	Conquistas
+activity	Activity	Aktivität	Actividad	Activité	Attività	Aktywność	Atividade
+adChoices	Ad privacy choices	Datenschutz bei Werbung	Privacidad de los anuncios	Confidentialité des annonces	Privacy degli annunci	Prywatność reklam	Privacidade dos anúncios
+adUnavailable	No ad is available right now. Try again in a moment.	Gerade ist keine Werbung verfügbar. Versuche es gleich noch einmal.	Ahora no hay anuncios disponibles. Inténtalo en un momento.	Aucune annonce disponible pour l’instant. Réessaie dans un moment.	Nessun annuncio disponibile al momento. Riprova tra poco.	Teraz nie ma dostępnej reklamy. Spróbuj za chwilę.	Nenhum anúncio disponível agora. Tente de novo em instantes.
+advancedStats	See score trends, averages and answer times for every game with Premium.	Mit Premium siehst du Verlauf, Durchschnitt und Antwortzeiten für jedes Spiel.	Con Premium ves la evolución, la media y los tiempos de cada juego.	Avec Premium, suis l’évolution, la moyenne et les temps de chaque jeu.	Con Premium vedi andamento, media e tempi di ogni gioco.	Z Premium zobaczysz trendy, średnie i czasy odpowiedzi w każdej grze.	Com o Premium você vê evolução, média e tempos de cada jogo.
+advertisement	Advertisement	Anzeige	Publicidad	Publicité	Pubblicità	Reklama	Publicidade
+again	Again	Nochmal	Otra vez	Rejouer	Ancora	Jeszcze raz	De novo
+allGames	All games	Alle Spiele	Todos los juegos	Tous les jeux	Tutti i giochi	Wszystkie gry	Todos os jogos
+analytics	Share usage statistics	Nutzungsstatistik teilen	Compartir estadísticas de uso	Partager les statistiques d’usage	Condividi statistiche di utilizzo	Udostępniaj statystyki użycia	Compartilhar estatísticas de uso
+analyticsSub	Helps us fix crashes and balance the games	Hilft uns, Abstürze zu beheben und Spiele abzustimmen	Nos ayuda a corregir fallos y equilibrar los juegos	Nous aide à corriger les plantages et équilibrer les jeux	Ci aiuta a correggere i crash e bilanciare i giochi	Pomaga nam naprawiać błędy i dopracowywać gry	Ajuda a corrigir falhas e equilibrar os jogos
+appearance	Appearance	Darstellung	Apariencia	Apparence	Aspetto	Wygląd	Aparência
+attemptsLeft	Free attempts today: {n}	Freie Versuche heute: {n}	Intentos gratis hoy: {n}	Essais gratuits aujourd’hui : {n}	Tentativi gratis oggi: {n}	Darmowe próby na dziś: {n}	Tentativas grátis hoje: {n}
+average	Average	Durchschnitt	Media	Moyenne	Media	Średnia	Média
+avgMs	{n} ms average	Ø {n} ms	{n} ms de media	{n} ms en moyenne	{n} ms in media	średnio {n} ms	{n} ms em média
+badCode	This code does not work. Check the letters, and make sure both of you have the latest version.	Dieser Code funktioniert nicht. Prüfe die Zeichen und ob ihr beide die neueste Version habt.	Este código no funciona. Revisa las letras y que ambos tengáis la última versión.	Ce code ne fonctionne pas. Vérifie les caractères et que vous avez tous deux la dernière version.	Questo codice non funziona. Controlla le lettere e che abbiate entrambi l’ultima versione.	Ten kod nie działa. Sprawdź znaki i czy oboje macie najnowszą wersję.	Este código não funciona. Confira as letras e se ambos têm a versão mais recente.
+best	Best	Bestwert	Récord	Record	Record	Rekord	Recorde
+bestIs	Your best is {n}.	Dein Rekord ist {n}.	Tu récord es {n}.	Ton record est de {n}.	Il tuo record è {n}.	Twój rekord to {n}.	Seu recorde é {n}.
+bonusDaily	Bonus challenge	Bonus-Herausforderung	Reto extra	Défi bonus	Sfida bonus	Wyzwanie dodatkowe	Desafio bônus
+bonusReady	Three more games for today	Drei weitere Spiele für heute	Tres juegos más para hoy	Trois jeux de plus aujourd’hui	Altri tre giochi per oggi	Jeszcze trzy gry na dziś	Mais três jogos para hoje
+brainScore	Brain Score	Brain Score	Brain Score	Brain Score	Brain Score	Brain Score	Brain Score
+brainScoreNote	The average of your five skills, based on your best recent games. It measures your form in Snapwit and nothing else.	Der Schnitt deiner fünf Fähigkeiten aus deinen besten letzten Spielen. Er misst deine Form in Snapwit und sonst nichts.	La media de tus cinco habilidades según tus mejores partidas recientes. Mide tu forma en Snapwit y nada más.	La moyenne de tes cinq compétences d’après tes meilleures parties récentes. Il mesure ta forme dans Snapwit, rien d’autre.	La media delle tue cinque abilità nelle migliori partite recenti. Misura la tua forma in Snapwit e nient’altro.	Średnia z pięciu umiejętności, liczona z najlepszych ostatnich gier. Mierzy Twoją formę w Snapwit i nic więcej.	A média das suas cinco habilidades nas melhores partidas recentes. Mede sua forma no Snapwit e nada mais.
+buyCancelled	Purchase cancelled. You were not charged.	Kauf abgebrochen. Dir wurde nichts berechnet.	Compra cancelada. No se te ha cobrado nada.	Achat annulé. Tu n’as pas été débité.	Acquisto annullato. Non ti è stato addebitato nulla.	Zakup anulowany. Nic nie pobraliśmy.	Compra cancelada. Nada foi cobrado.
+buyFailed	The purchase did not go through. Try again, or check your payment method in Google Play.	Der Kauf hat nicht geklappt. Versuche es erneut oder prüfe die Zahlungsart in Google Play.	La compra no se completó. Inténtalo de nuevo o revisa tu método de pago en Google Play.	L’achat n’a pas abouti. Réessaie ou vérifie ton moyen de paiement dans Google Play.	L’acquisto non è riuscito. Riprova o controlla il metodo di pagamento in Google Play.	Zakup się nie powiódł. Spróbuj ponownie albo sprawdź metodę płatności w Google Play.	A compra não foi concluída. Tente de novo ou confira a forma de pagamento no Google Play.
+buyPending	Payment is pending. It unlocks once Google Play confirms it.	Zahlung ausstehend. Freischaltung nach Bestätigung durch Google Play.	Pago pendiente. Se activará cuando Google Play lo confirme.	Paiement en attente. Déblocage dès confirmation de Google Play.	Pagamento in attesa. Si sblocca alla conferma di Google Play.	Płatność w toku. Odblokujemy po potwierdzeniu przez Google Play.	Pagamento pendente. Libera quando o Google Play confirmar.
+buyThanks	Thank you! Your purchase is active.	Danke! Dein Kauf ist aktiv.	¡Gracias! Tu compra está activa.	Merci ! Ton achat est actif.	Grazie! Il tuo acquisto è attivo.	Dziękujemy! Zakup jest aktywny.	Obrigado! Sua compra está ativa.
+calm	Less motion	Weniger Bewegung	Menos movimiento	Moins d’animations	Meno movimento	Mniej animacji	Menos movimento
+calmSub	Turns off decorative animations	Schaltet dekorative Animationen aus	Desactiva las animaciones decorativas	Désactive les animations décoratives	Disattiva le animazioni decorative	Wyłącza ozdobne animacje	Desativa animações decorativas
+canYouBeatMe	Can you beat me?	Schlägst du mich?	¿Puedes ganarme?	Peux-tu me battre ?	Riesci a battermi?	Pobijesz mnie?	Consegue me vencer?
+cannotOpen	Could not open the page. Check your connection.	Seite konnte nicht geöffnet werden. Prüfe deine Verbindung.	No se pudo abrir la página. Revisa tu conexión.	Impossible d’ouvrir la page. Vérifie ta connexion.	Impossibile aprire la pagina. Controlla la connessione.	Nie udało się otworzyć strony. Sprawdź połączenie.	Não foi possível abrir a página. Confira sua conexão.
+challengeFriend	Challenge a friend	Freunde herausfordern	Reta a un amigo	Défier un ami	Sfida un amico	Rzuć wyzwanie	Desafie um amigo
+challengeHow	You both play exactly the same rounds, on your own phones, whenever you like. The higher score wins.	Ihr spielt genau dieselben Runden, jeder auf seinem Handy, wann ihr wollt. Der höhere Wert gewinnt.	Jugáis exactamente las mismas rondas, cada uno en su móvil y cuando quiera. Gana la puntuación más alta.	Vous jouez exactement les mêmes manches, chacun sur son téléphone, quand vous voulez. Le meilleur score gagne.	Giocate esattamente gli stessi round, ognuno sul suo telefono, quando volete. Vince il punteggio più alto.	Gracie dokładnie te same rundy, każde na swoim telefonie i kiedy chce. Wygrywa wyższy wynik.	Vocês jogam exatamente as mesmas rodadas, cada um no seu celular, quando quiser. Vence a maior pontuação.
+challengeSub	Same rounds, two phones, one code	Gleiche Runden, zwei Handys, ein Code	Mismas rondas, dos móviles, un código	Mêmes manches, deux téléphones, un code	Stessi round, due telefoni, un codice	Te same rundy, dwa telefony, jeden kod	Mesmas rodadas, dois celulares, um código
+close	Close	Schließen	Cerrar	Fermer	Chiudi	Zamknij	Fechar
+code	Code	Code	Código	Code	Codice	Kod	Código
+colorSymbols	Symbols on colors	Symbole auf Farben	Símbolos en los colores	Symboles sur les couleurs	Simboli sui colori	Symbole na kolorach	Símbolos nas cores
+colorSymbolsSub	Play without relying on color vision	Spielen, ohne Farben unterscheiden zu müssen	Juega sin depender de los colores	Jouer sans distinguer les couleurs	Gioca senza distinguere i colori	Graj bez rozróżniania kolorów	Jogue sem depender das cores
+copied	Code copied	Code kopiert	Código copiado	Code copié	Codice copiato	Kod skopiowany	Código copiado
+copyCode	Copy code	Code kopieren	Copiar código	Copier le code	Copia codice	Kopiuj kod	Copiar código
+customMix	Custom mix	Eigener Mix	Mezcla propia	Mix personnalisé	Mix personale	Własny zestaw	Mix próprio
+customMixHow	Pick at least two games, or take on all fifteen in one go.	Wähle mindestens zwei Spiele oder nimm alle fünfzehn auf einmal.	Elige al menos dos juegos o atrévete con los quince seguidos.	Choisis au moins deux jeux, ou enchaîne les quinze d’un coup.	Scegli almeno due giochi, oppure affrontali tutti e quindici.	Wybierz co najmniej dwie gry albo zmierz się ze wszystkimi piętnastoma.	Escolha pelo menos dois jogos ou encare os quinze de uma vez.
+customMixSub	Your own set of games	Deine eigene Spielauswahl	Tu propia selección de juegos	Ta propre sélection de jeux	La tua selezione di giochi	Twój własny wybór gier	Sua própria seleção de jogos
+dailyChallenge	Daily Challenge	Tägliche Challenge	Reto diario	Défi du jour	Sfida del giorno	Wyzwanie dnia	Desafio diário
+disclaimer	Snapwit is a game. Scores are not an IQ test, a medical assessment or a diagnosis.	Snapwit ist ein Spiel. Die Werte sind kein IQ-Test, keine medizinische Beurteilung und keine Diagnose.	Snapwit es un juego. Las puntuaciones no son un test de CI, una evaluación médica ni un diagnóstico.	Snapwit est un jeu. Les scores ne sont ni un test de QI, ni un avis médical, ni un diagnostic.	Snapwit è un gioco. I punteggi non sono un test del QI, una valutazione medica o una diagnosi.	Snapwit to gra. Wyniki nie są testem IQ, oceną medyczną ani diagnozą.	Snapwit é um jogo. As pontuações não são teste de QI, avaliação médica nem diagnóstico.
+draw	A perfect tie!	Genau unentschieden!	¡Empate exacto!	Égalité parfaite !	Parità perfetta!	Dokładny remis!	Empate exato!
+duelHow	Put the phone between you. You both see the same round; the first correct answer takes the point. A wrong answer locks you out until the next round.	Legt das Handy zwischen euch. Ihr seht dieselbe Runde; die erste richtige Antwort holt den Punkt. Wer falsch liegt, setzt bis zur nächsten Runde aus.	Poned el móvil entre los dos. Veis la misma ronda; la primera respuesta correcta se lleva el punto. Si fallas, esperas a la siguiente.	Posez le téléphone entre vous. Vous voyez la même manche ; la première bonne réponse marque. Une erreur te bloque jusqu’à la suivante.	Mettete il telefono tra voi. Vedete lo stesso round; la prima risposta giusta fa punto. Chi sbaglia aspetta il round dopo.	Połóżcie telefon między sobą. Widzicie tę samą rundę, a punkt zdobywa pierwsza dobra odpowiedź. Błąd blokuje do następnej rundy.	Coloquem o celular entre vocês. Os dois veem a mesma rodada; a primeira resposta certa marca. Quem erra espera a próxima.
+duelLose	So close	Knapp vorbei	Casi	Presque	Per un soffio	Było blisko	Foi por pouco
+duelRule	First to {n} points	Wer zuerst {n} Punkte hat	Gana quien llegue a {n} puntos	Premier à {n} points	Vince chi arriva a {n} punti	Kto pierwszy zdobędzie {n} pkt	Quem fizer {n} pontos primeiro
+duelSub	Two players, one phone	Zwei Spieler, ein Handy	Dos jugadores, un móvil	Deux joueurs, un téléphone	Due giocatori, un telefono	Dwie osoby, jeden telefon	Dois jogadores, um celular
+duelWin	You win!	Gewonnen!	¡Ganaste!	Gagné !	Hai vinto!	Wygrana!	Você venceu!
+firstResult	First result: now beat it	Erstes Ergebnis: jetzt übertriff es	Primer resultado: ahora supéralo	Premier résultat : à toi de le battre	Primo risultato: ora battilo	Pierwszy wynik: teraz go pobij	Primeiro resultado: agora supere
+go	Go	Los	Ir	OK	Vai	Dalej	Ir
+haptics	Vibration	Vibration	Vibración	Vibrations	Vibrazione	Wibracje	Vibração
+haveCode	Got a code?	Hast du einen Code?	¿Tienes un código?	Tu as un code ?	Hai un codice?	Masz kod?	Tem um código?
+history	History	Verlauf	Historial	Historique	Cronologia	Historia	Histórico
+historyLimit	Showing the last {n} days. Premium keeps everything.	Letzte {n} Tage. Premium zeigt alles.	Últimos {n} días. Premium lo muestra todo.	{n} derniers jours. Premium affiche tout.	Ultimi {n} giorni. Premium mostra tutto.	Ostatnie {n} dni. Premium pokazuje całość.	Últimos {n} dias. O Premium mostra tudo.
+home	Home	Start	Inicio	Accueil	Home	Ekran główny	Início
+impossibleHow	A new game every round, and it gets harder fast. How far can you go?	Jede Runde ein anderes Spiel, und es wird schnell schwerer. Wie weit kommst du?	Un juego distinto en cada ronda y cada vez más difícil. ¿Hasta dónde llegas?	Un jeu différent à chaque manche, de plus en plus dur. Jusqu’où iras-tu ?	Un gioco diverso a ogni round, sempre più difficile. Fin dove arrivi?	Co rundę inna gra i coraz trudniej. Jak daleko zajdziesz?	Um jogo diferente a cada rodada, cada vez mais difícil. Até onde você vai?
+impossibleSub	One mistake and it is over	Ein Fehler und es ist vorbei	Un error y se acabó	Une erreur et c’est fini	Un errore ed è finita	Jeden błąd i koniec	Um erro e acabou
+inARow	in a row	in Folge	seguidas	d’affilée	di fila	z rzędu	seguidas
+language	Language	Sprache	Idioma	Langue	Lingua	Język	Idioma
+licenses	Open-source licenses	Open-Source-Lizenzen	Licencias de código abierto	Licences open source	Licenze open source	Licencje open source	Licenças de código aberto
+marathon	All 15 games	Alle 15 Spiele	Los 15 juegos	Les 15 jeux	Tutti i 15 giochi	Wszystkie 15 gier	Todos os 15 jogos
+modeDuel	1 vs 1	1 gegen 1	1 contra 1	1 contre 1	1 contro 1	1 na 1	1 contra 1
+modeImpossible	Impossible	Unmöglich	Imposible	Impossible	Impossibile	Niemożliwe	Impossível
+modeMix	60-second mix	60-Sekunden-Mix	Mezcla de 60 segundos	Mix 60 secondes	Mix da 60 secondi	Zestaw na 60 sekund	Mix de 60 segundos
+modes	Modes	Modi	Modos	Modes	Modalità	Tryby	Modos
+newBest	New best, up by {n}	Neuer Rekord, {n} mehr	Nuevo récord, {n} más	Nouveau record, {n} de plus	Nuovo record, {n} in più	Nowy rekord, o {n} więcej	Novo recorde, {n} a mais
+newChallenge	Start a new one	Neue Herausforderung	Crea uno nuevo	Lancer un nouveau défi	Creane una nuova	Stwórz nowe	Crie um novo
+newChallengeHow	Play first, then send your score with the code.	Spiel zuerst und schicke dann dein Ergebnis mit dem Code.	Juega primero y luego envía tu puntuación con el código.	Joue d’abord, puis envoie ton score avec le code.	Gioca prima tu, poi invia il punteggio con il codice.	Najpierw zagraj, potem wyślij wynik z kodem.	Jogue primeiro e depois envie sua pontuação com o código.
+newLabel	New	Neu	Nuevo	Nouveau	Nuovo	Nowa	Novo
+nextGame	Next game	Nächstes Spiel	Siguiente	Jeu suivant	Prossimo	Następna gra	Próximo
+nextIn	Next one in {s}	Nächste in {s}	El próximo en {s}	Prochain dans {s}	La prossima tra {s}	Następne za {s}	Próximo em {s}
+nothingToRestore	No purchases found on this Google account.	Keine Käufe in diesem Google-Konto gefunden.	No hay compras en esta cuenta de Google.	Aucun achat trouvé sur ce compte Google.	Nessun acquisto trovato su questo account Google.	Na tym koncie Google nie ma zakupów.	Nenhuma compra encontrada nesta conta Google.
+oneMistake	One mistake ends the run	Ein Fehler beendet den Lauf	Un error termina la partida	Une erreur met fin à la partie	Un errore chiude la partita	Jeden błąd kończy grę	Um erro encerra a partida
+oneTime	One payment. No subscription.	Eine Zahlung. Kein Abo.	Un solo pago. Sin suscripción.	Un seul paiement. Pas d’abonnement.	Un solo pagamento. Nessun abbonamento.	Jedna płatność. Bez subskrypcji.	Um pagamento. Sem assinatura.
+passUntil	Premium is active until {s}	Premium ist aktiv bis {s}	Premium activo hasta las {s}	Premium actif jusqu’à {s}	Premium attivo fino alle {s}	Premium działa do {s}	Premium ativo até {s}
+pause	Pause	Pause	Pausa	Pause	Pausa	Pauza	Pausar
+paused	Paused	Pausiert	En pausa	En pause	In pausa	Pauza	Pausado
+pausedHint	The round you left counts as a miss. The next one starts fresh.	Die unterbrochene Runde zählt als Fehler. Danach geht es normal weiter.	La ronda interrumpida cuenta como fallo. La siguiente empieza de cero.	La manche interrompue compte comme ratée. La suivante repart à zéro.	Il round interrotto vale come errore. Il prossimo riparte da zero.	Przerwana runda liczy się jako błąd. Następna zacznie się od nowa.	A rodada interrompida conta como erro. A próxima começa do zero.
+perkColors	Every accent color	Alle Akzentfarben	Todos los colores de acento	Toutes les couleurs d’accent	Tutti i colori principali	Wszystkie kolory przewodnie	Todas as cores de destaque
+perkHistory	Full history of every game	Vollständiger Spielverlauf	Historial completo de partidas	Historique complet des parties	Cronologia completa delle partite	Pełna historia gier	Histórico completo de partidas
+perkModes	Unlimited Impossible, custom mixes and the 15-game marathon	Unbegrenzt Unmöglich, eigene Mixe und der 15-Spiele-Marathon	Imposible sin límite, mezclas propias y el maratón de 15 juegos	Impossible illimité, mix personnalisés et marathon de 15 jeux	Impossibile senza limiti, mix personali e maratona di 15 giochi	Niemożliwe bez limitu, własne zestawy i maraton 15 gier	Impossível sem limite, mixes próprios e a maratona de 15 jogos
+perkNoAds	No ads	Keine Werbung	Sin anuncios	Aucune publicité	Niente pubblicità	Bez reklam	Sem anúncios
+perkStats	Trends, averages and answer times for every game	Verlauf, Durchschnitt und Antwortzeiten für jedes Spiel	Evolución, medias y tiempos de cada juego	Évolution, moyennes et temps pour chaque jeu	Andamento, medie e tempi di ogni gioco	Trendy, średnie i czasy odpowiedzi w każdej grze	Evolução, médias e tempos de cada jogo
+play	Play	Spielen	Jugar	Jouer	Gioca	Graj	Jogar
+playAndSend	Play and send	Spielen und senden	Jugar y enviar	Jouer et envoyer	Gioca e invia	Zagraj i wyślij	Jogar e enviar
+playing	Playing	Spielen	Juego	Jeu	Gioco	Rozgrywka	Jogo
+premium	Premium	Premium	Premium	Premium	Premium	Premium	Premium
+premiumActive	Premium is yours	Premium gehört dir	Premium es tuyo	Premium est à toi	Premium è tuo	Masz Premium	O Premium é seu
+premiumForever	Premium forever	Premium für immer	Premium para siempre	Premium à vie	Premium per sempre	Premium na zawsze	Premium para sempre
+premiumSub	No ads, more modes, deeper stats	Keine Werbung, mehr Modi, mehr Statistik	Sin anuncios, más modos, más datos	Sans pub, plus de modes, plus de stats	Niente ads, più modalità, più dati	Bez reklam, więcej trybów i statystyk	Sem anúncios, mais modos, mais dados
+premiumTitle	Pay once, keep it	Einmal zahlen, behalten	Paga una vez y es tuyo	Paie une fois, garde-le	Paghi una volta, è tuo	Płacisz raz, masz na stałe	Pague uma vez e é seu
+privacy	Privacy	Datenschutz	Privacidad	Confidentialité	Privacy	Prywatność	Privacidade
+privacyPolicy	Privacy policy	Datenschutzerklärung	Política de privacidad	Politique de confidentialité	Informativa sulla privacy	Polityka prywatności	Política de privacidade
+progressTitle	Progress	Fortschritt	Progreso	Progrès	Progressi	Postępy	Progresso
+quickPlay	Quick play	Schnelles Spiel	Partida rápida	Partie rapide	Partita veloce	Szybka gra	Jogo rápido
+quit	Quit	Beenden	Salir	Quitter	Esci	Zakończ	Sair
+rematch	Rematch	Revanche	Revancha	Revanche	Rivincita	Rewanż	Revanche
+removeAds	Just remove ads	Nur Werbung entfernen	Solo quitar anuncios	Seulement sans publicité	Rimuovi solo gli annunci	Tylko usuń reklamy	Só remover anúncios
+restore	Restore purchases	Käufe wiederherstellen	Restaurar compras	Restaurer les achats	Ripristina acquisti	Przywróć zakupy	Restaurar compras
+restored	Purchases restored	Käufe wiederhergestellt	Compras restauradas	Achats restaurés	Acquisti ripristinati	Zakupy przywrócone	Compras restauradas
+resume	Continue	Weiter	Continuar	Continuer	Continua	Kontynuuj	Continuar
+rounds	Rounds: {n}	Runden: {n}	Rondas: {n}	Manches : {n}	Round: {n}	Rundy: {n}	Rodadas: {n}
+score	Score	Punkte	Puntuación	Score	Punteggio	Wynik	Pontuação
+seconds	{n} seconds	{n} Sekunden	{n} segundos	{n} secondes	{n} secondi	{n} sekund	{n} segundos
+settings	Settings	Einstellungen	Ajustes	Réglages	Impostazioni	Ustawienia	Configurações
+share	Share	Teilen	Compartir	Partager	Condividi	Udostępnij	Compartilhar
+shareFailed	Sharing did not work. Try again.	Teilen hat nicht geklappt. Versuche es noch einmal.	No se pudo compartir. Inténtalo de nuevo.	Le partage a échoué. Réessaie.	Condivisione non riuscita. Riprova.	Nie udało się udostępnić. Spróbuj ponownie.	Não foi possível compartilhar. Tente de novo.
+shareHint	Your friend gets exactly the same rounds with this code.	Mit diesem Code spielt dein Freund genau dieselben Runden.	Con este código, tu amigo juega exactamente las mismas rondas.	Avec ce code, ton ami joue exactement les mêmes manches.	Con questo codice il tuo amico gioca gli stessi identici round.	Z tym kodem znajomy zagra dokładnie te same rundy.	Com este código, seu amigo joga exatamente as mesmas rodadas.
+shareImpossible	I survived {n} rounds of Impossible in Snapwit. Can you beat me?	Ich habe {n} Runden Unmöglich in Snapwit überlebt. Schlägst du mich?	Sobreviví {n} rondas de Imposible en Snapwit. ¿Puedes ganarme?	J’ai survécu à {n} manches d’Impossible dans Snapwit. Peux-tu me battre ?	Ho superato {n} round di Impossibile in Snapwit. Riesci a battermi?	Mój wynik w trybie Niemożliwe w Snapwit: {n} z rzędu. Pobijesz mnie?	Sobrevivi a {n} rodadas do Impossível no Snapwit. Consegue me vencer?
+shareText	I scored {n}/1000 in {s}. Can you beat me?	Ich habe {n}/1000 in {s}. Schlägst du mich?	Hice {n}/1000 en {s}. ¿Puedes ganarme?	J’ai fait {n}/1000 à {s}. Peux-tu me battre ?	Ho fatto {n}/1000 in {s}. Riesci a battermi?	Mój wynik: {n}/1000, {s}. Pobijesz mnie?	Fiz {n}/1000 em {s}. Consegue me vencer?
+sound	Sound	Ton	Sonido	Son	Audio	Dźwięk	Som
+start	Start	Start	Empezar	Commencer	Inizia	Start	Começar
+stats	Stats	Statistik	Datos	Stats	Statistiche	Statystyki	Estatísticas
+statsEmpty	Nothing here yet. Play a game and it shows up.	Noch nichts hier. Spiel eine Runde und es erscheint.	Aún no hay nada. Juega una partida y aparecerá.	Rien pour l’instant. Joue une partie et ça s’affichera.	Ancora niente. Gioca una partita e apparirà.	Jeszcze nic tu nie ma. Zagraj, a się pojawi.	Nada por aqui ainda. Jogue uma partida e vai aparecer.
+storeOffline	Google Play is not reachable right now. Everything else works offline.	Google Play ist gerade nicht erreichbar. Alles andere funktioniert offline.	Google Play no está disponible ahora. Lo demás funciona sin conexión.	Google Play est injoignable pour l’instant. Le reste marche hors ligne.	Google Play non è raggiungibile ora. Il resto funziona offline.	Google Play jest teraz niedostępne. Reszta działa offline.	O Google Play não está acessível agora. O resto funciona offline.
+streakDays	Day streak: {n}	Tage in Folge: {n}	Días seguidos: {n}	Jours d’affilée : {n}	Giorni di fila: {n}	Dni z rzędu: {n}	Dias seguidos: {n}
+support	Help and contact	Hilfe und Kontakt	Ayuda y contacto	Aide et contact	Aiuto e contatti	Pomoc i kontakt	Ajuda e contato
+terms	Terms of use	Nutzungsbedingungen	Términos de uso	Conditions d’utilisation	Termini d’uso	Warunki korzystania	Termos de uso
+themeDark	Dark	Dunkel	Oscuro	Sombre	Scuro	Ciemny	Escuro
+themeLight	Light	Hell	Claro	Clair	Chiaro	Jasny	Claro
+themeSystem	System	System	Sistema	Système	Sistema	Systemowy	Sistema
+time	Answer time	Antwortzeit	Tiempo	Temps	Tempo	Czas odpowiedzi	Tempo
+toBeat	To beat: {n}	Zu schlagen: {n}	A batir: {n}	À battre : {n}	Da battere: {n}	Do pobicia: {n}	Para vencer: {n}
+training	Training	Training	Práctica	Entraînement	Allenamento	Trening	Treino
+trainingSub	Pick a skill. The difficulty follows how well you play.	Wähle eine Fähigkeit. Die Schwierigkeit passt sich dir an.	Elige una habilidad. La dificultad se adapta a ti.	Choisis une compétence. La difficulté s’adapte à toi.	Scegli un’abilità. La difficoltà si adatta a te.	Wybierz umiejętność. Trudność dopasuje się do Ciebie.	Escolha uma habilidade. A dificuldade se adapta a você.
+tryPremium	Try Premium for {n} min	Premium {n} Min. testen	Prueba Premium {n} min	Essayer Premium {n} min	Prova Premium per {n} min	Wypróbuj Premium przez {n} min	Teste o Premium por {n} min
+unlockColor	Unlock this color	Farbe freischalten	Desbloquear este color	Débloquer cette couleur	Sblocca questo colore	Odblokuj ten kolor	Desbloquear esta cor
+unlockColorBody	Watch one ad to keep this color, or get all of them with Premium.	Sieh dir eine Werbung an, um diese Farbe zu behalten, oder hol dir alle mit Premium.	Mira un anuncio para quedarte este color o consíguelos todos con Premium.	Regarde une annonce pour garder cette couleur, ou obtiens-les toutes avec Premium.	Guarda un annuncio per tenere questo colore o ottienili tutti con Premium.	Obejrzyj jedną reklamę, by zachować ten kolor, albo zdobądź wszystkie z Premium.	Assista a um anúncio para ficar com esta cor ou tenha todas com o Premium.
+unlocked	Achievement unlocked	Erfolg freigeschaltet	Logro desbloqueado	Succès débloqué	Obiettivo sbloccato	Osiągnięcie odblokowane	Conquista desbloqueada
+watchAd	Watch ad	Werbung ansehen	Ver anuncio	Voir l’annonce	Guarda annuncio	Obejrzyj reklamę	Ver anúncio
+watchAdToPlay	Watch an ad for one more attempt	Werbung ansehen für einen weiteren Versuch	Mira un anuncio y juega otra vez	Regarde une annonce pour un essai de plus	Guarda un annuncio per un altro tentativo	Obejrzyj reklamę, by zagrać jeszcze raz	Veja um anúncio para mais uma tentativa
+watchAdToUnlock	Watch an ad to unlock	Werbung ansehen zum Freischalten	Mira un anuncio para desbloquear	Regarde une annonce pour débloquer	Guarda un annuncio per sbloccare	Obejrzyj reklamę, by odblokować	Veja um anúncio para desbloquear
+welcomeTitle	How fast are you?	Wie schnell bist du?	¿Qué tan rápido eres?	Tu réagis vite ?	Quanto sei veloce?	Jaki masz refleks?	Qual é a sua velocidade?
+youLost	{n} still stands	{n} bleibt ungeschlagen	{n} sigue imbatido	{n} reste à battre	{n} resta imbattuto	{n} wciąż niepobite	{n} segue imbatível
+youWon	You beat {n}!	{n} geschlagen!	¡Superaste {n}!	Tu as battu {n} !	Hai battuto {n}!	Pobity wynik {n}!	Você superou {n}!
+rTop	Outstanding.	Überragend.	Extraordinario.	Exceptionnel.	Straordinario.	Znakomicie.	Extraordinário.
+rGreat	Sharp round.	Starke Runde.	Gran partida.	Belle partie.	Gran partita.	Świetna runda.	Ótima partida.
+rGood	Solid.	Solide.	Muy bien.	Solide.	Molto bene.	Solidnie.	Muito bem.
+rOk	Warming up.	Du wirst warm.	Vas entrando en calor.	Tu t’échauffes.	Ti stai scaldando.	Rozkręcasz się.	Esquentando.
+rLow	Tough one. Go again.	Schwierig. Gleich nochmal.	Difícil. Otra vez.	Pas facile. On y retourne.	Difficile. Riprova.	Trudne. Jeszcze raz.	Difícil. Tente de novo.
+sSpeed	Speed	Tempo	Velocidad	Vitesse	Velocità	Szybkość	Velocidade
+sMemory	Memory	Gedächtnis	Memoria	Mémoire	Memoria	Pamięć	Memória
+sFocus	Focus	Fokus	Atención	Attention	Attenzione	Skupienie	Foco
+sLogic	Logic	Logik	Lógica	Logique	Logica	Logika	Lógica
+sPrecision	Precision	Präzision	Precisión	Précision	Precisione	Precyzja	Precisão
+gReaction	Snap	Reflex	Reflejo	Réflexe	Scatto	Refleks	Reflexo
+gVisualMemory	Afterglow	Nachbild	Destello	Rémanence	Bagliore	Powidok	Clarão
+gNumberMemory	Digit Vault	Zahlentresor	Caja de cifras	Coffre à chiffres	Cassaforte	Sejf cyfr	Cofre de números
+gColorConfusion	Ring or Core	Ring oder Kern	Aro o núcleo	Anneau ou cœur	Anello o nucleo	Pierścień czy rdzeń	Anel ou núcleo
+gPattern	What Comes Next	Was kommt jetzt	¿Qué sigue?	Et ensuite ?	Cosa viene dopo	Co dalej	O que vem depois
+gFastMath	Missing Number	Fehlende Zahl	Número perdido	Nombre manquant	Numero mancante	Brakująca liczba	Número que falta
+gFindDiff	Two Scenes	Zwei Bilder	Dos escenas	Deux scènes	Due scene	Dwa obrazki	Duas cenas
+gSequence	Echo	Echo	Eco	Écho	Eco	Echo	Eco
+gPeripheral	Corner of the Eye	Augenwinkel	De reojo	Coin de l’œil	Coda dell’occhio	Kątem oka	Canto do olho
+gTracking	Lost in the Crowd	In der Menge	Entre la multitud	Dans la foule	Nella folla	W tłumie	Na multidão
+gOddOneOut	The Odd One	Der Abweichler	El distinto	L’intrus	L’intruso	Odmieniec	O diferente
+gPrecisionTap	Dead Center	Volltreffer	En el blanco	Pile dessus	In pieno	W punkt	Na mosca
+gReverse	Opposite Day	Verkehrte Welt	Al revés	Le monde à l’envers	Al contrario	Na opak	Ao contrário
+gSpatial	Blind Walk	Blindflug	A ciegas	À l’aveugle	Alla cieca	Po omacku	Às cegas
+gRhythm	Keep the Beat	Im Takt	Sigue el ritmo	En rythme	A tempo	Trzymaj rytm	No ritmo
+hReaction	Tap the moment the halves snap together. Not before.	Tippe, sobald die Hälften zusammenschnappen. Nicht vorher.	Toca en cuanto las mitades se unan. No antes.	Touche dès que les moitiés se rejoignent. Pas avant.	Tocca appena le metà si uniscono. Non prima.	Dotknij, gdy połówki się złączą. Nie wcześniej.	Toque assim que as metades se juntarem. Não antes.
+hVisualMemory	Remember the lit tiles, then tap them.	Merke dir die leuchtenden Felder und tippe sie an.	Memoriza las casillas iluminadas y tócalas.	Retiens les cases allumées, puis touche-les.	Memorizza le caselle accese, poi toccale.	Zapamiętaj podświetlone pola i dotknij ich.	Memorize os quadros acesos e toque neles.
+hNumberMemory	Remember the number, then type it.	Merke dir die Zahl und tippe sie ein.	Memoriza el número y escríbelo.	Retiens le nombre, puis tape-le.	Memorizza il numero, poi digitalo.	Zapamiętaj liczbę i wpisz ją.	Memorize o número e digite.
+hColorConfusion	See where the pin points, then tap that color.	Schau, wohin die Nadel zeigt, und tippe die Farbe.	Mira dónde apunta la aguja y toca ese color.	Regarde où pointe l’épingle et touche cette couleur.	Guarda dove punta lo spillo e tocca quel colore.	Zobacz, co wskazuje szpilka, i dotknij tego koloru.	Veja onde o alfinete aponta e toque nessa cor.
+hPattern	Work out the rule and pick what comes next.	Finde die Regel und wähle, was folgt.	Descubre la regla y elige lo que sigue.	Trouve la règle et choisis la suite.	Trova la regola e scegli cosa viene dopo.	Odkryj regułę i wybierz, co będzie dalej.	Descubra a regra e escolha o que vem depois.
+hFastMath	Tap the number that completes the sum.	Tippe die Zahl, die die Rechnung löst.	Toca el número que completa la operación.	Touche le nombre qui complète l’opération.	Tocca il numero che completa l’operazione.	Dotknij liczby, która uzupełnia działanie.	Toque no número que completa a conta.
+hFindDiff	One shape has changed. Tap it in either scene.	Eine Form hat sich geändert. Tippe sie in einem der Bilder an.	Una figura ha cambiado. Tócala en cualquier escena.	Une forme a changé. Touche-la dans l’une des scènes.	Una forma è cambiata. Toccala in una delle scene.	Jeden kształt się zmienił. Dotknij go na dowolnym obrazku.	Uma forma mudou. Toque nela em qualquer cena.
+hSequence	Watch the pads light up, then repeat the order.	Merke dir die Reihenfolge und wiederhole sie.	Mira el orden de las luces y repítelo.	Observe l’ordre des lumières, puis répète-le.	Osserva l’ordine delle luci, poi ripetilo.	Zapamiętaj kolejność i ją powtórz.	Veja a ordem das luzes e repita.
+hPeripheral	Keep your eyes on the cross. Tap where the solid dot flashed.	Schau auf das Kreuz. Tippe, wo der volle Punkt aufblitzte.	Mira la cruz. Toca donde brilló el punto lleno.	Fixe la croix. Touche l’endroit où le point plein a brillé.	Fissa la croce. Tocca dove è apparso il punto pieno.	Patrz na krzyżyk. Dotknij miejsca, gdzie błysnęła pełna kropka.	Olhe para a cruz. Toque onde o ponto cheio piscou.
+hTracking	Follow the marked dots as they move, then tap them.	Verfolge die markierten Punkte und tippe sie an.	Sigue los puntos marcados y luego tócalos.	Suis les points marqués, puis touche-les.	Segui i punti segnati, poi toccali.	Śledź oznaczone kropki, a potem ich dotknij.	Siga os pontos marcados e depois toque neles.
+hOddOneOut	One shape is different. Find it.	Eine Form ist anders. Finde sie.	Una figura es distinta. Encuéntrala.	Une forme est différente. Trouve-la.	Una forma è diversa. Trovala.	Jeden kształt jest inny. Znajdź go.	Uma forma é diferente. Encontre.
+hPrecisionTap	Tap when the shrinking ring meets the target.	Tippe, wenn der Ring das Ziel trifft.	Toca cuando el aro coincida con el objetivo.	Touche quand l’anneau rejoint la cible.	Tocca quando l’anello raggiunge il bersaglio.	Dotknij, gdy kurczący się pierścień trafi w cel.	Toque quando o anel encontrar o alvo.
+hReverse	Solid arrow: swipe its way. Hollow arrow: swipe the opposite way.	Voller Pfeil: in Pfeilrichtung wischen. Hohler Pfeil: entgegengesetzt.	Flecha llena: desliza en su dirección. Hueca: al contrario.	Flèche pleine : glisse dans son sens. Creuse : à l’opposé.	Freccia piena: scorri nella sua direzione. Vuota: al contrario.	Pełna strzałka: przesuń w jej stronę. Pusta: w przeciwną.	Seta cheia: deslize na direção dela. Vazia: ao contrário.
+hSpatial	Follow the arrows in your head from the dot. Tap where you end up.	Folge den Pfeilen im Kopf ab dem Punkt. Tippe auf das Ziel.	Sigue las flechas mentalmente desde el punto. Toca dónde acabas.	Suis les flèches de tête depuis le point. Touche l’arrivée.	Segui le frecce a mente dal punto. Tocca dove arrivi.	Idź w myślach za strzałkami od kropki. Dotknij miejsca, gdzie skończysz.	Siga as setas de cabeça a partir do ponto. Toque onde terminar.
+hRhythm	Listen to the beat, then keep it going by tapping.	Hör den Takt und tippe ihn weiter.	Escucha el ritmo y síguelo tocando.	Écoute le rythme, puis continue en tapant.	Ascolta il ritmo, poi continua toccando.	Posłuchaj rytmu i wystukuj go dalej.	Ouça o ritmo e continue tocando.
+aFirstGame	Finish your first game	Beende dein erstes Spiel	Termina tu primera partida	Termine ta première partie	Finisci la prima partita	Ukończ pierwszą grę	Termine sua primeira partida
+aAllGames	Play all 15 games	Spiele alle 15 Spiele	Juega a los 15 juegos	Joue aux 15 jeux	Gioca a tutti i 15 giochi	Zagraj we wszystkie 15 gier	Jogue todos os 15 jogos
+aScore	Score {n} in any game	Erreiche {n} in einem Spiel	Consigue {n} en un juego	Atteins {n} dans un jeu	Fai {n} in un gioco	Zdobądź {n} w dowolnej grze	Faça {n} em qualquer jogo
+aStreak	Play {n} days in a row	Spiele {n} Tage in Folge	Juega {n} días seguidos	Joue {n} jours d’affilée	Gioca {n} giorni di fila	Graj {n} dni z rzędu	Jogue {n} dias seguidos
+aGames	Finish {n} games	Beende {n} Spiele	Termina {n} partidas	Termine {n} parties	Finisci {n} partite	Ukończ {n} gier	Termine {n} partidas
+aBrain	Reach a Brain Score of {n}	Erreiche einen Brain Score von {n}	Llega a {n} de Brain Score	Atteins un Brain Score de {n}	Raggiungi un Brain Score di {n}	Osiągnij Brain Score {n}	Alcance {n} de Brain Score
+aImpossible	Survive {n} rounds of Impossible	Überlebe {n} Runden Unmöglich	Sobrevive {n} rondas de Imposible	Survis à {n} manches d’Impossible	Supera {n} round di Impossibile	Przetrwaj {n} rund w trybie Niemożliwe	Sobreviva a {n} rodadas do Impossível
+aDuel	Play a 1 vs 1 match	Spiele ein 1-gegen-1-Match	Juega un 1 contra 1	Joue un 1 contre 1	Gioca un 1 contro 1	Rozegraj pojedynek 1 na 1	Jogue um 1 contra 1
+aChallenge	Play a friend’s challenge	Spiele eine Challenge mit Code	Juega un reto con código	Joue un défi avec un code	Gioca una sfida con codice	Zagraj w wyzwanie z kodem	Jogue um desafio com código

@@ -1,0 +1,14 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - lib/l10n/**
+
+formatter:
+  page_width: 110
+
+linter:
+  rules:
+    - unawaited_futures
